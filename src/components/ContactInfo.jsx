@@ -4,7 +4,6 @@ import { Phone, Mail, Calendar, MessageSquare } from 'lucide-react';
 
 const ContactInfo = () => {
   return (
-    
     <div className="bg-primary text-white p-10 rounded-xl shadow-lg mb-8 min-h-[400px] flex flex-col justify-center">
       <h3 className="text-2xl font-bold mb-6">Información de contacto</h3>
       
@@ -13,8 +12,8 @@ const ContactInfo = () => {
           <Phone className="h-6 w-6 mr-4 mt-1" />
           <div>
             <p className="font-medium">Teléfono</p>
-            <p className="text-white/80">+54 9 11 3174-7845</p>
-            <p className="text-white/80">022 55 465489</p>
+            <a href="tel:+5491131747845" className="block text-white/80 hover:text-white hover:underline">+54 9 11 3174-7845</a>
+            <a href="tel:+542255465489" className="block text-white/80 hover:text-white hover:underline">022 55 465489</a>
           </div>
         </div>
         
@@ -22,7 +21,7 @@ const ContactInfo = () => {
           <Mail className="h-6 w-6 mr-4 mt-1" />
           <div>
             <p className="font-medium">Email</p>
-            <p className="text-white/80">claromar.vg@gmail.com</p>
+            <a href="mailto:claromar.vg@gmail.com" className="block text-white/80 hover:text-white hover:underline">claromar.vg@gmail.com</a>
           </div>
         </div>
         
@@ -39,7 +38,7 @@ const ContactInfo = () => {
           <MessageSquare className="h-6 w-6 mr-4 mt-1" />
           <div>
             <p className="font-medium">WhatsApp</p>
-            <p className="text-white/80">+54 9 11 3174-7845</p>
+            <a href="https://wa.me/5491131747845" target="_blank" rel="noopener noreferrer" className="block text-white/80 hover:text-white hover:underline">+54 9 11 3174-7845</a>
             <p className="text-white/80">Respuesta inmediata</p>
           </div>
         </div>

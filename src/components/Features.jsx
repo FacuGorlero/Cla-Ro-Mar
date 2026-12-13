@@ -22,7 +22,7 @@ const features = [
   {
     icon: <Grill className="h-10 w-10 text-primary" />,
     title: 'Parrilla',
-    description: 'Parrilla para disfrutar de unos asados y tiempo en familia!.'
+    description: 'Parrilla para disfrutar de unos asados y tiempo en familia.'
   },
   {
     icon: <Car className="h-10 w-10 text-primary" />,

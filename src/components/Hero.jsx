@@ -97,7 +97,7 @@ const Hero = () => {
           </div>
           <div className="h-10 w-px bg-white/30"></div>
           <div className="text-center">
-            <p className="text-white font-medium">Zona Norte</p>
+            <p className="text-white font-medium">Zona Sur</p>
             <p className="text-white/80 text-sm">ubicación tranquila</p>
           </div>
           <div className="h-10 w-px bg-white/30"></div>

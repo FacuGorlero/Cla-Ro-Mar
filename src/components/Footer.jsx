@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Facebook, Instagram, Twitter, Mail, Phone } from 'lucide-react';
+import { Mail, Phone } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -20,7 +20,6 @@ const Footer = () => {
             <p className="text-white/80 mb-4">
               Ofrecemos departamentos de calidad para que disfrutes de unas vacaciones inolvidables en Villa Gesell.
             </p>
-          
           </motion.div>
           
           <motion.div
@@ -56,11 +55,11 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start">
                 <Mail className="h-5 w-5 mr-3 mt-0.5" />
-                <span className="text-white/80">claromar.vg@gmail.com</span>
+                <a href="mailto:claromar.vg@gmail.com" className="text-white/80 hover:text-secondary transition-colors">claromar.vg@gmail.com</a>
               </li>
               <li className="flex items-start">
                 <Phone className="h-5 w-5 mr-3 mt-0.5" />
-                <span className="text-white/80">+54 9 11 3174-7845</span>
+                <a href="tel:+5491131747845" className="text-white/80 hover:text-secondary transition-colors">+54 9 11 3174-7845</a>
               </li>
               <li className="flex items-start">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 mr-3 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">

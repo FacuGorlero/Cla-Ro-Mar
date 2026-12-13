@@ -9,15 +9,10 @@ const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY > 50) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
-      }
-    };
+    const handleScroll = () => setIsScrolled(window.scrollY > 50);
 
-    window.addEventListener('scroll', handleScroll);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -26,17 +21,13 @@ const Navbar = () => {
   };
 
   const scrollToSection = (sectionId) => {
-  setMobileMenuOpen(false);
+    setMobileMenuOpen(false);
 
-  setTimeout(() => {
-    const section = document.getElementById(sectionId);
-    if (section) {
-      section.scrollIntoView({ behavior: 'smooth' });
-    }
-  }, 100); // espera que la animación termine un poco
-};
-
-
+    // espera a que el menú móvil empiece a cerrarse antes de scrollear
+    setTimeout(() => {
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+    }, 100);
+  };
 
   const navLinks = [
     { name: 'Inicio', href: '#inicio', sectionId: 'inicio' },
@@ -55,13 +46,10 @@ const Navbar = () => {
             transition={{ duration: 0.5 }}
             className="flex items-center"
           >
-            <a href="#" onClick={() => scrollToSection('inicio')} className="flex items-center">
+            <a href="#inicio" onClick={(e) => { e.preventDefault(); scrollToSection('inicio'); }} className="flex items-center">
               <span className={`text-xl md:text-2xl font-bold ${isScrolled ? 'text-primary' : 'text-white text-shadow'}`}>
                 CLA-RO-MAR, Villa Gesell
               </span>
-              {/* {<span className={`ml-2 text-xl md:text-2xl font-light ${isScrolled ? 'text-secondary' : 'text-white text-shadow'}`}>
-                Departamentos
-              </span>} */}
             </a>
           </motion.div>
 
@@ -104,6 +92,7 @@ const Navbar = () => {
               variant="ghost"
               size="icon"
               onClick={toggleMobileMenu}
+              aria-label={mobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
               className={isScrolled ? 'text-foreground' : 'text-white'}
             >
               {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}

@@ -1,12 +1,11 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-// import ContactFormWrapper from '@/components/ContactFormWrapper';
 import ContactDetails from '@/components/ContactDetails';
 
-const Contact = ({ predefinedMessage }) => {
+const Contact = () => {
   return (
-    <section id="contacto" className="py-20 bg-muted ">
+    <section id="contacto" className="py-20 bg-muted">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <motion.h2 
@@ -28,7 +27,6 @@ const Contact = ({ predefinedMessage }) => {
         </div>
 
         <div className="flex justify-center">
-          {/* <ContactFormWrapper predefinedMessage={predefinedMessage} /> */}
           <ContactDetails />
         </div>
       </div>

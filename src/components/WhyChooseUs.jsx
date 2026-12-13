@@ -8,7 +8,7 @@ const WhyChooseUs = () => {
     "Excelente ubicación a pocas cuadras de la playa",
     "Excelente atención durante toda tu estadía",
     "Atendido por sus dueños",
-    "Contamos con inquilinos que nos visitan desde hace más de 30 años!."
+    "Contamos con inquilinos que nos visitan desde hace más de 30 años!"
   ];
 
   return (

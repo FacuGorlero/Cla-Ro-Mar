@@ -32,8 +32,8 @@ const Location = () => {
               </h3>
               <p className="text-muted-foreground mb-6">
                 CLA-RO-MAR<br />
-                Esquina 135 y Av 2, Villa Gesell, Provincia de Buenos Aires, Argentina<br></br>
-                Esquina 138 y Av 2, Villa Gesell, Provincia de Buenos Aires, Argentina<br></br>
+                Esquina 135 y Av 2, Villa Gesell, Provincia de Buenos Aires, Argentina<br />
+                Esquina 138 y Av 2, Villa Gesell, Provincia de Buenos Aires, Argentina<br />
                 C.137 Entre Av 5 y 6, Villa Gesell, Provincia de Buenos Aires, Argentina
               </p>
 

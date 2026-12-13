@@ -1,6 +1,6 @@
 🌊 Cla-Ro-Mar – Website Oficial
 
-Sitio web institucional para Cla-Ro-Mar, complejo de departamentos de alquiler temporario ubicado en Mar del Plata.
+Sitio web institucional para Cla-Ro-Mar, complejo de departamentos de alquiler temporario ubicado en Villa Gesell.
 El objetivo del proyecto es mostrar los departamentos, ubicación, servicios y facilitar el contacto con potenciales huéspedes.
 
 🔗 Web en producción: https://claromar.com.ar/
